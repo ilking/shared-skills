@@ -82,9 +82,11 @@ The user owns the decisions. Your job is to give them what they need to decide w
 
 > **You:** This drops the index on `orders.user_id`. The dashboard query will then
 > full-scan about 40M rows. I suggest keeping it.
+> 
 > **User:** Drop it anyway.
 >
 > ✅ "Dropped. Migration in `migrations/0042_drop_orders_user_idx.sql`."
+> 
 > ❌ "Dropped, though I'd really recommend reconsidering since performance may suffer..."
 
 ---
